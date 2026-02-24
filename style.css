@@ -1,0 +1,170 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:'poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(to right,#f5e6d3,#f3d6b3);
+}
+
+/*nav bar*/
+nav{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding: 20px 50px;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: 700;
+    color:#8b5e34;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap:30px;
+}
+
+nav ul li{
+    position: relative;
+}
+
+
+nav ul li a{
+    text-decoration: none;
+    color:#333;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover{
+    color:#00f2ff;
+    transform:scale(1.1);
+    text-decoration: underline;
+}
+
+/*drop down items*/
+.dropdown-menu{
+    display:none;
+    position:absolute;
+    top:30px;
+    left:0;
+    background: white;
+    list-style:none;
+    padding:10px 0;
+    border-radius:8px;
+    box-shadow:0 5px 10px rgba(0,0,0,0,1);
+    min-width: 120px;
+
+}
+/*dropdown items*/
+
+.dropdown-menu li{
+    padding:8px 15px;
+}
+/*dropdown links*/
+.dropdown-menu li a{
+    color:#333;
+    display: block;
+}
+
+/*show dropdown on hover(main line)*/
+.dropdown:hover .dropdown-menu{
+    display:block;
+}
+
+/*hero section*/
+
+.hero{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height:85vh;
+    padding:0 80px;
+    flex-wrap: wrap;
+}
+
+.hero-img img{
+    width: 320px;
+    height:320px;
+    border-radius: 50%;
+    border:8px solid #d8bfa0;
+}
+
+.hero-content{
+    max-width:500px;
+}
+
+.hero-content h1{
+font-size:38px;
+margin-bottom: 10px;
+}
+
+.hero-content span{
+    color:#8b5e34;
+}
+
+.highlight{
+    font-weight:700;
+}
+
+.hero-content p{
+    margin: 15px 0;
+    color:#444;
+}
+
+.social-icons{
+    margin-top: 15px;
+}
+.social-icons a{
+    font-size: 24px;
+    margin-right: 15px;
+    color:#8b5e34;
+    text-decoration: none;
+}
+
+.btn{
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: #8b5e34;
+    color:white;
+    border:none;
+    border-radius: 5px;
+    cursor:pointer;
+}
+.btn:hover{
+    background:#6e4726;
+}
+
+@media(max-width:768px){
+    nav{
+        padding: 15px 20px;
+    }
+    nav ul{
+        gap: 15px;
+        font-size: 14px;
+    }
+
+
+.hero{
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+}
+.hero-img img{
+    width: 180px;
+    height: 180px;
+    max-bottom:20px;
+}
+.hero-content h1{
+    fony-size:28px;
+}
+
+.hero-content p{
+    font-size: 15px;
+}
+}
